@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-182213-6749-cauchy-window-moving-order-gibbs-entropy",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Prove that along the joint limit $A\\to\\infty$, $\\alpha\\to\\infty$, and $\\alpha\\log A/A\\to 0$,\n$$\nS(\\rho_{A,\\alpha})-\\log Q\\longrightarrow 1.\n$$\n\nEstablish the derivative limit for the exact log power trace as in the source. For $t\\in(1/2,2)$ set $F_{A,\\alpha}(t)=\\log\\operatorname{Tr}(X_A^{t\\alpha})-\\log T$. Show that\n$$\nF'_{A,\\alpha}(1)\n=\\frac{\\alpha\\,\\operatorname{Tr}(X_A^\\alpha\\log X_A)}{T}\n\\longrightarrow -1\n$$\nin the same joint limit.",
+          "title": "Von Neumann entropy at slowly growing Cauchy-window Gibbs order",
+          "value": "The limit determines the constant term in the von Neumann entropy of the trace-normalized Cauchy-window power at real growing orders."
+        },
+        "zh": {
+          "statement": "证明当 $A\\to\\infty$、$\\alpha\\to\\infty$ 且 $\\alpha\\log A/A\\to 0$ 时，\n$$\nS(\\rho_{A,\\alpha})-\\log Q\\longrightarrow 1.\n$$\n\n按照原文的证明目标，控制精确对数幂迹的导数。对 $t\\in(1/2,2)$ 令 $F_{A,\\alpha}(t)=\\log\\operatorname{Tr}(X_A^{t\\alpha})-\\log T$，证明在同一联合极限下，\n$$\nF'_{A,\\alpha}(1)\n=\\frac{\\alpha\\,\\operatorname{Tr}(X_A^\\alpha\\log X_A)}{T}\n\\longrightarrow -1.\n$$",
+          "title": "Cauchy 窗 Gibbs 态的缓慢增长阶 von Neumann 熵",
+          "value": "该极限确定了实数阶缓慢增长时，Cauchy 窗迹归一化幂的 von Neumann 熵常数项。"
+        }
+      },
+      "source": {
+        "authors": [
+          "loning"
+        ],
+        "locator": "loning, “Research: Gibbs states of the Cauchy window at slowly growing Rényi order,” trureturing-books issue #9576, frozen issue body lines 3 and 8. Line 3 states the entropy asymptotic and line 8 records its completion by controlling the derivative of the exact log power trace.",
+        "path": "README.md",
+        "prior_credit": "The frozen issue marks the entropy asymptotic complete. Appendix H proves the scalar power-trace asymptotic. The fixed Blueprint gives the log power-trace derivative limit in writing, and the spectral identity S(ρ) = log T − F′(1) yields the entropy limit. The pinned Lean theorem proves the general convex derivative lemma.",
+        "revision": "1cdacf19665868abca6dc7617adf25fd4126f1d3",
+        "sha256": "834939a70c7a4d73bf4b4be290d0659bc8d27388ee900c9460a7b9508201644d"
+      },
+      "state": "preparing",
+      "target_digest": "4c2dc2d59aad909ca6e80b439146d4618531ebfda858e2eda72bf22bb250d939"
+    }
+  }
 }
